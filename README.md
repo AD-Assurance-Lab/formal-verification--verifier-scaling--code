@@ -48,3 +48,7 @@ a technical due-diligence session is not.
   rather than resolution was the capacity lever under pixel-space verification, and why that
   reasoning **no longer applies** under a physical parameterization
 - `lab--future-plans--docs/RESEARCH_DIRECTIONS.md`, entries Q3, P1 and R2
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
